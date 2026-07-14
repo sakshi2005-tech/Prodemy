@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Inter", sans-serif;
+  background: #f4f6f9;
+  color: #1d1d1f;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 6%;
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.logo img {
+    height: 40px;
+    width: auto;
+    object-fit: contain;
+}
+nav {
+  display: flex;
+  gap: 18px;
+}
+nav a {
+  text-decoration: none;
+  color: #64748b;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+nav a.active,
+nav a:hover {
+  background: #2a52be;
+  color: #fff;
+}
+.logout-btn {
+  background: #2a52be;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+}
+
+/* Header */
+.page-header {
+  margin: 40px 6%;
+}
+.page-header h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+/* Top 3 */
+.top-three {
+  margin: 20px 6%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 20px;
+}
+
+.top-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  width: 180px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  position: relative;
+}
+
+.top-card.first {
+  height: 200px;
+  border: 2px solid gold;
+}
+
+.top-card.second {
+  height: 170px;
+}
+
+.top-card.third {
+  height: 150px;
+}
+
+.rank {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #2a52be;
+  color: #fff;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+/* Search */
+.search-section {
+  margin: 30px 6%;
+  display: flex;
+  gap: 15px;
+}
+
+.search-section input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.search-section button {
+  background: #2a52be;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Table */
+.table-section {
+  margin: 20px 6%;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+th,
+td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  background: #f1f5f9;
+}

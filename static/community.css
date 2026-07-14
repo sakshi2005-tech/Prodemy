@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Inter", sans-serif;
+  background: #f4f6f9;
+  color: #1d1d1f;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 6%;
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.logo img {
+    height: 40px;
+    width: auto;
+    object-fit: contain;
+}
+nav {
+  display: flex;
+  gap: 18px;
+}
+nav a {
+  text-decoration: none;
+  color: #64748b;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+nav a.active,
+nav a:hover {
+  background: #2a52be;
+  color: #fff;
+}
+.logout-btn {
+  background: #2a52be;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+}
+
+/* Header */
+.page-header {
+  margin: 40px 6%;
+}
+.page-header h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+/* Create Post */
+.create-post {
+  margin: 20px 6%;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.create-post textarea {
+  resize: none;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  height: 80px;
+}
+.create-post button {
+  align-self: flex-end;
+  background: #2a52be;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Feed */
+#feed {
+  margin: 30px 6%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.post {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.post-header {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.avatar {
+  width: 45px;
+  height: 45px;
+  background: #2a52be;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-weight: 600;
+}
+
+.post-header span {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.post-actions {
+  display: flex;
+  gap: 20px;
+}
+
+.post-actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #64748b;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.like-btn.liked {
+  color: #ef4444;
+}
+
+.comments {
+  display: none;
+}
+
+.comments input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}

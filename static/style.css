@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f4f6f9;
+  color: #1d1d1f;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5%;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+}
+
+.logo-box img {
+  height: 40px;
+  width: 40px;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #64748b;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+nav a.active,
+nav a:hover {
+  background: #2A52BE;
+  color: white;
+}
+
+.logout-btn {
+  padding: 8px 16px;
+  border: none;
+  background: #2A52BE;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Hero */
+.hero {
+  margin: 40px 5%;
+  background: linear-gradient(135deg,#2A52BE,#2073C7);
+  padding: 40px;
+  border-radius: 20px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: 28px;
+}
+
+.stats-mini {
+  display: flex;
+  gap: 20px;
+}
+
+.mini-card {
+  background: rgba(255,255,255,0.2);
+  padding: 15px 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.mini-card span {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+/* Stats Section */
+.stats {
+  margin: 40px 5%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.card h4 {
+  color: #64748b;
+  font-weight: 500;
+}
+
+.card h2 {
+  margin: 10px 0;
+}
+
+.card span {
+  color: #94a3b8;
+  font-size: 14px;
+}

@@ -1,0 +1,80 @@
+ * Serving Flask app 'app'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 674-441-370
+127.0.0.1 - - [19/Feb/2026 13:06:39] "POST /login HTTP/1.1" 200 -
+127.0.0.1 - - [19/Feb/2026 13:07:01] "OPTIONS /login HTTP/1.1" 200 -
+127.0.0.1 - - [19/Feb/2026 13:07:01] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:07:38] "OPTIONS /login HTTP/1.1" 200 -
+127.0.0.1 - - [19/Feb/2026 13:07:38] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:08:07] "OPTIONS /login HTTP/1.1" 200 -
+127.0.0.1 - - [19/Feb/2026 13:08:08] "POST /login HTTP/1.1" 200 -
+127.0.0.1 - - [19/Feb/2026 13:08:38] "OPTIONS /login HTTP/1.1" 200 -
+127.0.0.1 - - [19/Feb/2026 13:08:38] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:11:23] "OPTIONS /login HTTP/1.1" 200 -
+127.0.0.1 - - [19/Feb/2026 13:11:24] "POST /login HTTP/1.1" 200 -
+127.0.0.1 - - [19/Feb/2026 13:11:45] "OPTIONS /login HTTP/1.1" 200 -
+127.0.0.1 - - [19/Feb/2026 13:11:45] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:11:46] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:11:46] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:11:47] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:11:48] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:11:49] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:11:49] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:11:50] "OPTIONS /login HTTP/1.1" 200 -
+127.0.0.1 - - [19/Feb/2026 13:11:50] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:12:36] "OPTIONS /login HTTP/1.1" 200 -
+127.0.0.1 - - [19/Feb/2026 13:12:36] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:12:36] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:12:42] "OPTIONS /login HTTP/1.1" 200 -
+127.0.0.1 - - [19/Feb/2026 13:12:42] "POST /login HTTP/1.1" 200 -
+127.0.0.1 - - [19/Feb/2026 13:31:22] "OPTIONS /login HTTP/1.1" 200 -
+127.0.0.1 - - [19/Feb/2026 13:31:22] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:34:53] "OPTIONS /signup HTTP/1.1" 200 -
+127.0.0.1 - - [19/Feb/2026 13:34:53] "[31m[1mPOST /signup HTTP/1.1[0m" 409 -
+127.0.0.1 - - [19/Feb/2026 13:35:46] "OPTIONS /login HTTP/1.1" 200 -
+127.0.0.1 - - [19/Feb/2026 13:35:46] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:36:34] "OPTIONS /login HTTP/1.1" 200 -
+127.0.0.1 - - [19/Feb/2026 13:36:34] "POST /login HTTP/1.1" 200 -
+127.0.0.1 - - [19/Feb/2026 13:56:26] "OPTIONS /login HTTP/1.1" 200 -
+127.0.0.1 - - [19/Feb/2026 13:56:26] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:56:26] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:57:03] "OPTIONS /login HTTP/1.1" 200 -
+127.0.0.1 - - [19/Feb/2026 13:57:03] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:57:03] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:57:13] "OPTIONS /login HTTP/1.1" 200 -
+127.0.0.1 - - [19/Feb/2026 13:57:13] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:57:14] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:57:15] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:57:32] "OPTIONS /login HTTP/1.1" 200 -
+127.0.0.1 - - [19/Feb/2026 13:57:32] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:57:33] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:57:34] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:57:35] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:57:36] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:57:36] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:57:36] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:57:36] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:57:36] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:57:36] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:57:37] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:57:37] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 13:57:37] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [19/Feb/2026 16:56:24] "OPTIONS /login HTTP/1.1" 200 -
+127.0.0.1 - - [19/Feb/2026 16:56:25] "POST /login HTTP/1.1" 200 -
+ * Detected change in '/Users/kinjal/Desktop/Prodemy Dh/Prodemy/backend/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 674-441-370
+ * Detected change in '/Users/kinjal/Desktop/Prodemy Dh/Prodemy/backend/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 674-441-370
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/resource_tracker.py:324: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-yx8jl_66'}
+  warnings.warn(
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/resource_tracker.py:324: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-r_n1p2wz'}
+  warnings.warn(

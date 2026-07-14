@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Profile | Prodemy</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/profile.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" sizes="16x16" href="/Logo/Prodemy SVG.png">
+
+
+    <script src="/JS/auth-check.js"></script>
+</head>
+
+<body>
+    <div id="header-placeholder"></div>
+
+    <main class="container fade-in">
+        <div class="profile-layout">
+            <!-- Sidebar -->
+            <aside class="profile-sidebar">
+                <div class="glass-card profile-main-card">
+                    <div class="profile-header">
+                        <div class="avatar-large">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Alex" alt="Profile"
+                                id="profile-avatar-img">
+                            <button class="edit-avatar"><i class="fas fa-camera"></i></button>
+                        </div>
+                        <h3 class="user-name" id="display-name">Alex Johnson</h3>
+                        <p class="user-handle" id="display-email">@alex_codes</p>
+                    </div>
+
+                    <div class="profile-stats-mini">
+                        <div class="p-stat">
+                            <span class="val">2.4k</span>
+                            <span class="lbl">XP</span>
+                        </div>
+                        <div class="p-stat">
+                            <span class="val">47</span>
+                            <span class="lbl">Tasks</span>
+                        </div>
+                        <div class="p-stat">
+                            <span class="val">8</span>
+                            <span class="lbl">Badges</span>
+                        </div>
+                    </div>
+
+                    <ul class="profile-menu">
+                        <li class="active"><a href="#"><i class="fas fa-user-cog"></i> Account Settings</a></li>
+                        <li><a href="#"><i class="fas fa-bell"></i> Notifications</a></li>
+                        <li><a href="#"><i class="fas fa-shield-alt"></i> Privacy & Security</a></li>
+                        <li class="logout"><a href="#" id="profile-logout-btn"><i class="fas fa-sign-out-alt"></i>
+                                Logout</a></li>
+                    </ul>
+                </div>
+            </aside>
+
+            <!-- Content Area -->
+            <section class="profile-content">
+                <div class="glass-card">
+                    <h3>Account Settings</h3>
+                    <form class="settings-form" id="profile-form">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Full Name</label>
+                                <input type="text" id="profile-name" value="Alex Johnson">
+                            </div>
+                            <div class="form-group">
+                                <label>Email Address</label>
+                                <input type="email" id="profile-email" value="alex.j@example.com" disabled>
+                            </div>
+                            <div class="form-group">
+                                <label>Username</label>
+                                <input type="text" value="alex_codes">
+                            </div>
+                            <div class="form-group">
+                                <label>Location</label>
+                                <input type="text" value="San Francisco, CA">
+                            </div>
+                        </div>
+                        <div class="form-group" style="margin-top:20px">
+                            <label>Bio</label>
+                            <textarea
+                                rows="4">Passionate about web development and building community-driven platforms. Currently mastering React and System Design.</textarea>
+                        </div>
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-outline"
+                                style="border:1px solid #e5e7eb; color:#1d1d1f">Cancel</button>
+                            <button type="submit" class="btn btn-primary" id="saveBtn">Save Changes</button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="glass-card" style="margin-top:24px">
+                    <h3>Achievements</h3>
+                    <div class="achievements-grid">
+                        <div class="achievement-item">
+                            <div class="a-icon"><i class="fas fa-seedling"></i></div>
+                            <span>Early Adopter</span>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="a-icon"><i class="fas fa-fire"></i></div>
+                            <span>7 Day Streak</span>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="a-icon"><i class="fas fa-graduation-cap"></i></div>
+                            <span>Roadmap Pioneer</span>
+                        </div>
+                        <div class="achievement-item locked">
+                            <div class="a-icon"><i class="fas fa-lock"></i></div>
+                            <span>30 Day Streak</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="/JS/profile.js"></script>
+    <script src="/JS/header-loader.js"></script>
+</body>
+
+</html>

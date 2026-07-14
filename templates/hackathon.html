@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Hackathon | Prodemy</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="/static/hackathon.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="icon" type="image/x-icon" sizes="16x16" href="/Logo/Prodemy SVG.png">
+    <script src="/JS/auth-check.js"></script>
+</head>
+
+<body>
+
+    <!-- Navbar placeholder -->
+    <div id="header-placeholder"></div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div>
+            <h1>Opportunities</h1>
+            <p>Discover hackathons, events, and certifications to boost your career.</p>
+        </div>
+
+        <div class="applied-box">
+            <i class="bi bi-trophy-fill"></i>
+            <div>
+                <span>Applied to</span>
+                <h3>12 events</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search & Filters -->
+    <section class="filters">
+        <div class="search-box">
+            <i class="bi bi-search"></i>
+            <input type="text" id="searchInput" placeholder="Search opportunities...">
+        </div>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-type="all">All</button>
+            <button class="filter-btn" data-type="hackathon">Hackathon</button>
+            <button class="filter-btn" data-type="event">Event</button>
+            <button class="filter-btn" data-type="certificate">Certificate</button>
+        </div>
+    </section>
+
+    <!-- Cards -->
+    <section class="cards-container" id="cards">
+        <script>
+            fetch("/hackathons")
+                .then(res => res.json())
+                .then(data => console.log("Hackathons:", data));
+        </script>
+
+
+        <div class="card" data-type="certificate">
+            <span class="tag certificate">CERTIFICATE</span>
+            <h3>AWS Cloud Practitioner</h3>
+            <p>Industry-recognized certification for cloud computing fundamentals.</p>
+            <div class="details">
+                <span><i class="bi bi-calendar"></i> Self-paced</span>
+                <span><i class="bi bi-globe"></i> Online</span>
+                <span><i class="bi bi-people"></i> Unlimited participants</span>
+            </div>
+            <div class="card-footer">
+                <span class="deadline ongoing">Ongoing</span>
+                <button>View Details</button>
+            </div>
+        </div>
+
+        <div class="card" data-type="event">
+            <span class="tag event">EVENT</span>
+            <h3>Google DevFest 2026</h3>
+            <p>Community-led developer conference hosted by Google Developer Groups.</p>
+            <div class="details">
+                <span><i class="bi bi-calendar"></i> Jan 5, 2026</span>
+                <span><i class="bi bi-globe"></i> Virtual</span>
+                <span><i class="bi bi-people"></i> 5000+ participants</span>
+            </div>
+            <div class="card-footer">
+                <span class="deadline">30 days left</span>
+                <button>View Details</button>
+            </div>
+        </div>
+
+    </section>
+
+    <script src="/JS/hackathon.js"></script>
+    <script src="/JS/header-loader.js"></script>
+</body>
+
+</html>
